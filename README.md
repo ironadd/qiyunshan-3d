@@ -1,8 +1,13 @@
-# 齐云山 · 安徽休宁
+# 齐云山 · 安徽休宁 ｜ Mount Qiyun
 
-[浏览器游览](https://ironadd.github.io/qiyunshan-3d/)　·　[下载 Blender 与 GLB 模型包](https://github.com/ironadd/qiyunshan-3d/releases/latest/download/qiyunshan-3d-models.zip)　·　[版本记录](https://github.com/ironadd/qiyunshan-3d/releases)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/qiyunshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/qiyunshan-3d/releases/latest/download/qiyunshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![月华天街与香炉峰](docs/preview.jpg)
+从登封桥走到月华天街，沿丹霞岩壁寻找摩崖石刻与玉虚宫。<br>
+[Walk along Yuehua Street](https://ironadd.github.io/qiyunshan-3d/#moon) and look beyond the white walls and dark tiles for the iron pavilion on a solitary peak. Nearby paths lead to cliff inscriptions and Yuxu Palace.
+
+[![月华天街与香炉峰](docs/preview.jpg)](https://ironadd.github.io/qiyunshan-3d/)
+
+[版本记录](https://github.com/ironadd/qiyunshan-3d/releases)
 
 从[登封桥](https://ironadd.github.io/qiyunshan-3d/#bridge)走进白岳，沿霞客古道歇脚十三亭，或直接[乘坐齐云索道](https://ironadd.github.io/qiyunshan-3d/#cable/walk/10/0)到望仙楼。穿过一天门，沿丹霞岩壁看[摩崖石刻](https://ironadd.github.io/qiyunshan-3d/#cliff)。转过三天门，便能看到沿山弯曲的[月华天街](https://ironadd.github.io/qiyunshan-3d/#moon)。
 
@@ -77,3 +82,21 @@ python tools/stone.py
 项目由 AI 辅助编程与建模，原创代码、程序纹理和原创几何采用 [MIT](LICENSE)。[Three.js](public/THREE-LICENSE.txt) 保留原许可。高程及相关衍生成果单独适用 [Copernicus 数据条款、署名及免责说明](public/DATA.txt)，再分发相关地形和模型时须一并保留。
 
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/longhushan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/longhushan.webp" alt="龙虎山 · Mount Longhu"><br><strong>龙虎山</strong><br><sub>Mount Longhu</sub></a><br><a href="https://github.com/ironadd/longhushan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/huangshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/huangshan.webp" alt="黄山 · Huangshan"><br><strong>黄山</strong><br><sub>Huangshan</sub></a><br><a href="https://github.com/ironadd/huangshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/jiuhuashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/jiuhuashan.webp" alt="九华山 · Mount Jiuhua"><br><strong>九华山</strong><br><sub>Mount Jiuhua</sub></a><br><a href="https://github.com/ironadd/jiuhuashan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
